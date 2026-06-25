@@ -1,0 +1,6 @@
+{
+  "name": "Lumina Bank",
+  "description": "Lumina Bank Smart Financial Coach and Wealth Management Dashboard - personalized recommendations, insights, product comparisons, investment portfolios, and interactive AI coach.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
